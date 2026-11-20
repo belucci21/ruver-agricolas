@@ -134,6 +134,8 @@ const EXISTING_POSTS = [
     date: '2026-10-26',
     dateLabel: '26 de octubre de 2026',
     category: '/malla-antimaleza',
+    modified: '2026-11-20',
+    modifiedLabel: '20 de noviembre de 2026',
     sections: [
       { heading: 'Qué resuelve la malla antimaleza', paragraphs: [
         'La malla antimaleza es una barrera física sobre el suelo que reduce la competencia de la maleza alrededor del cultivo. Su resultado depende de la preparación del terreno, la correcta fijación de los paños y el manejo de cultivo; cubre, no elimina el trabajo de deshierbe.',
@@ -148,8 +150,8 @@ const EXISTING_POSTS = [
       { heading: 'Cálculo paso a paso', paragraphs: [
         'Primero multiplica el ancho útil por la longitud de la hilera para obtener el área por paño; luego compárala con el área que quieres cubrir. La superficie nominal del rollo no equivale siempre a la cobertura útil: considera los solapes entre paños y los recortes de bordes antes de calcular el número de rollos.',
       ], list: [
-        'Ejemplo ilustrativo con números redondos: una hilera de 100 metros cubierta con 2 metros de ancho pide un rollo de 2 × 100 m como área base.',
-        'Si el paño debe traslaparse con el vecino, resta ese traslapo de la cobertura efectiva y añade el siguiente rollo según tu puesta en obra.',
+        'Ejemplo: para un terreno rectangular de 3,80 × 100 m, dos paños de 2 × 100 m colocados a lo largo y con un solape supuesto de 0,20 m cubren 3,80 × 100 m. Se necesitan dos rollos de ese formato para el área base.',
+        'Los dos rollos suman 400 m² nominales, pero el solape ocupa 20 m²: quedan 380 m² de cobertura. El ejemplo no incluye margen para bordes, recortes o desniveles; mídelo según tu instalación y consulta la cantidad final antes de comprar.',
       ] },
       { heading: 'Montaje y sujeción', paragraphs: [
         'Nivela el terreno y retira restos vegetales antes de colocar los paños. Fija los bordes al terreno y revisa que los encuentros queden solapados en el sentido que evite el paso de luz y el levantamiento por viento.',
