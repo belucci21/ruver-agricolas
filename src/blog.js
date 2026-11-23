@@ -76,9 +76,11 @@ const EXISTING_POSTS = [
     date: '2026-10-26',
     dateLabel: '26 de octubre de 2026',
     category: '/bandejas-almacigueras',
+    modified: '2026-11-23',
+    modifiedLabel: '23 de noviembre de 2026',
     sections: [
       { heading: 'Por qué importa el número de celdas', paragraphs: [
-        'Las bandejas almacigueras permiten producir plantines uniformes y trasplantarlos sin dañar la raíz. El número de celdas influye en la capacidad de producción, pero también hay que revisar dimensiones y volumen del alvéolo. El cultivo, el tiempo hasta el trasplante y el manejo ayudan a decidir el formato.',
+        'Las bandejas almacigueras ayudan a organizar la producción de plantines y facilitan su manejo durante el trasplante. El número de celdas influye en la capacidad de producción, pero también hay que revisar dimensiones y volumen del alvéolo. El cultivo, el tiempo hasta el trasplante y el manejo ayudan a decidir el formato.',
       ] },
       { heading: 'Elección de alvéolos según cultivo', paragraphs: [
         'La correspondencia del catálogo entre celdas y cultivos recomendados es la siguiente:',
@@ -91,6 +93,10 @@ const EXISTING_POSTS = [
       ] },
       { heading: 'Bandeja suelta o caja de 100', paragraphs: [
         'El catálogo vende la bandeja por unidad y también en cajas de 100 unidades, con precios netos al costado del total con IVA. Comprueba siempre la presentación de cada variante antes de comprar: el precio de una bandeja suelta no se compone directamente con el de la caja, y el despacho depende del volumen de cajas.',
+      ] },
+      { heading: 'Ejemplo: cuántas bandejas necesitas', paragraphs: [
+        'Para disponer de al menos 1.000 celdas, necesitas 8 bandejas de 128 celdas (1.024 celdas) o 5 bandejas de 200 celdas (1.000 celdas). Calcula el total dividiendo las celdas deseadas entre las celdas por bandeja y redondea hacia arriba.',
+        'Este cálculo cuenta espacios de siembra, no plantines logrados: considera germinación y pérdidas según tu experiencia. La cantidad de celdas por sí sola no determina cuál formato conviene; confirma el tamaño del alvéolo y la ficha antes de decidir.',
       ] },
       { heading: 'Qué enviar para cotizar', paragraphs: [
         'Indica el número de celdas y la cantidad que necesitas, más tu comuna. Con eso confirmamos presentación, disponibilidad, flete y plazo antes del pago.',
