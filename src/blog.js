@@ -108,21 +108,29 @@ const EXISTING_POSTS = [
     slug: 'cinta-de-riego-6-mil',
     title: 'Cinta de riego por goteo 6 mil | Blog RUVER',
     headline: 'Cinta de riego por goteo: qué revisar antes de comparar',
-    description: 'Especificaciones de la cinta de riego por goteo 6 mil de RUVER: rollo de 2.500 metros, goteros a 10, 15 o 20 cm y caudal de 1,1 L/h. Qué revisar y qué enviar para cotizar.',
+    description: 'Compara cinta de riego por goteo 6 mil en rollos de 2.500 metros con goteros a 10, 15 o 20 cm. Calcula los metros y revisa qué datos confirmar antes de cotizar.',
     date: '2026-10-26',
     dateLabel: '26 de octubre de 2026',
     category: '/cintas-de-riego',
+    modified: '2026-11-27',
+    modifiedLabel: '27 de noviembre de 2026',
     sections: [
       { heading: 'Dónde funciona bien', paragraphs: [
-        'El riego por goteo lleva el agua directo a la raíz. La cinta de 6 mil del catálogo está pensada para hortalizas de una temporada, donde el montaje se renueva entre ciclos de siembra.',
+        'El riego por goteo aplica agua cerca de las plantas. La elección de la cinta depende del cultivo, el diseño de las hileras, la calidad del agua y las condiciones de la instalación. Confirma su uso y duración en la ficha técnica del formato elegido.',
       ] },
       { heading: 'Especificaciones del rollo', paragraphs: [
         'Estas son las especificaciones publicadas del formato disponible:',
       ], list: [
-        'Espesor: 6 mil.',
+        'Espesor indicado en el catálogo: 6 mil. «Mil» es una milésima de pulgada, no un milímetro.',
         'Distancia entre goteros: 10, 15 o 20 cm.',
         'Rollo: 2.500 metros lineales.',
-        'Caudal por gotero: 1,1 L/h.',
+      ] },
+      { heading: 'Ejemplo: cuántos metros de cinta necesitas', paragraphs: [
+        'Si tienes 10 hileras de 200 metros y usas una línea de cinta por hilera, necesitas 2.000 metros lineales como base. Un rollo nominal de 2.500 metros cubriría esa cantidad en este ejemplo, antes de considerar recortes, pérdidas y otros márgenes.',
+        'Este cálculo sirve para preparar la cotización; no determina que la longitud sea compatible con la presión y el caudal de la instalación. Consulta la ficha técnica y revisa el diseño hidráulico antes de comprar.',
+      ] },
+      { heading: 'Caudal, presión y separación entre goteros', paragraphs: [
+        'La separación indica la distancia entre emisores; el caudal describe el agua que entrega cada emisor en determinadas condiciones. La presión de trabajo es otra especificación distinta. Confirma ambos valores y sus condiciones en la ficha del fabricante: el catálogo consultado no acredita aquí un caudal o una presión específicos.',
       ] },
       { heading: 'Datos para cotizar', paragraphs: [
         'Antes de comprar, revisa el diseño hidráulico y la calidad del agua: indica la superficie y el largo de las hileras, la separación entre plantas y la especificación de cinta que necesitas. Esos datos permiten precisar la solicitud; la compatibilidad hidráulica y el filtrado deben contrastarse con la ficha técnica y el diseño de la instalación.',
