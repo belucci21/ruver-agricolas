@@ -20,6 +20,8 @@ const EXISTING_POSTS = [
     date: '2026-10-26',
     dateLabel: '26 de octubre de 2026',
     category: '/malla-raschel',
+    modified: '2026-11-30',
+    modifiedLabel: '30 de noviembre de 2026',
     sections: [
       { heading: 'Qué es la malla raschel', paragraphs: [
         'La malla raschel es una red tejida de polietileno de alta densidad. En el catálogo de RUVER se usa para sombreaderos, cortavientos, cierres, estacionamientos y secado de fruta.',
@@ -33,6 +35,10 @@ const EXISTING_POSTS = [
       ] },
       { heading: 'Medidas del catálogo', paragraphs: [
         'Los formatos combinan anchos de 2,10 m y 4,20 m con rollos de 50 y 100 metros. En la página de la categoría puedes compararlos con su precio neto y el total con IVA.',
+      ] },
+      { heading: 'Cómo comparar raschel de 65 % y 80 %', paragraphs: [
+        'Si comparas dos mallas medidas bajo condiciones equivalentes, una de 80 % proporciona más sombra nominal que una de 65 %. Esa diferencia no indica por sí sola la temperatura bajo la malla ni cuál es mejor para un cultivo: revisa la ficha de cada producto y las necesidades de luz y ventilación.',
+        'Para comparar formatos, el catálogo incluye raschel negro de 65 % y de 80 % en rollos de 2,10 × 100 m. Cada rollo tiene 210 m² de superficie nominal; la cobertura útil puede ser menor al considerar uniones, fijación y recortes. Confirma las características y disponibilidad antes de cotizar.',
       ] },
       { heading: 'Qué revisar antes de cotizar', paragraphs: [
         'Mide la superficie a cubrir, define el porcentaje objetivo con quien cultiva y revisa la sujeción y los encuentros entre paños. Envíanos el porcentaje, el ancho, el largo y la cantidad de rollos para confirmar disponibilidad y flete antes del pago.',
