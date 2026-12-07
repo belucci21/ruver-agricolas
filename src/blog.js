@@ -56,20 +56,23 @@ const EXISTING_POSTS = [
     date: '2026-10-26',
     dateLabel: '26 de octubre de 2026',
     category: '/malla-antiafido',
+    modified: '2026-12-07',
+    modifiedLabel: '7 de diciembre de 2026',
     sections: [
       { heading: 'Para qué sirve la malla antiáfido', paragraphs: [
         'La malla se utiliza como barrera física frente a insectos en estructuras de cultivo. Su adecuación depende de la plaga objetivo, el poro real, el cierre de accesos y la ventilación necesaria. No se puede garantizar control de trips u otras plagas únicamente por indicar 40 o 50 mesh; confirma la ficha técnica y el manejo con tu asesor.',
       ] },
-      { heading: '40 mesh (16/10): más ventilación', paragraphs: [
-        'El formato 16/10 de 40 mesh se vende en rollos de 4 x 100 m, con 110 g/m², un 24 % de sombra y poros de 0,39 x 0,77 mm. Es la versión con el poro más grande de la familia, elegida cuando la ventilación de la estructura pesa más en el diseño.',
+      { heading: '40 mesh (16/10): formato de referencia', paragraphs: [
+        'La referencia 16/10 de 4 × 100 m figura con 110 g/m², 24 % de sombra y poros de 0,39 × 0,77 mm. El catálogo también lista rollos de 2, 3 y 5 m de ancho en 40 mesh. Confirma la ficha de la variante elegida antes de aplicar estos valores a otro ancho.',
       ] },
       { heading: '50 mesh (20/10): poro más fino', paragraphs: [
-        'El formato 20/10 de 50 mesh se vende en rollos de 5 x 100 m, con 125 g/m², un 32 % de sombra y poros de 0,27 x 0,77 mm. Reduce más el tamaño de partícula que deja pasar, y sigue exigiendo asegurar bordes, puertas y empalmes.',
+        'La referencia 20/10 de 5 × 100 m figura con 125 g/m², 32 % de sombra y poros de 0,27 × 0,77 mm. Una dimensión del poro es menor que en la referencia 40 mesh y la otra se mantiene en 0,77 mm. Para prever la ventilación de la estructura, pide datos de paso de aire y revisa cómo quedará instalada la malla.',
       ], list: [
         'Existe además la variante 50 mesh en color negro del mismo formato de 5 x 100 m.',
       ] },
       { heading: 'Cómo elegir la medida', paragraphs: [
         'Parte de la plaga objetivo y del cultivo: revisa qué combinación de mesh encaja con la ventilación necesaria y el tipo de estructura. Luego decide ancho y largo del rollo según tus paños; los precios por rollo están en la página de la categoría.',
+        'Al cotizar, indica las medidas de cada puerta, ventana o paño, cuántas piezas necesitas y la comuna de destino. Pide la ficha del rollo concreto y considera los márgenes de fijación y unión antes de calcular la cantidad.',
       ] },
     ],
   },
