@@ -72,6 +72,9 @@ export function BlogPost({ post }) {
       <div className="panel legal-contact">
         <h2>Cotizar este producto con RUVER</h2>
         <p className="legal-p">Escríbenos con la medida y la cantidad. Confirmamos disponibilidad, flete y plazo antes de cobrar o pagar.</p>
+        {post.category === '/malla-antimaleza' && <p className="legal-p">
+          <a href="/malla-antimaleza#cotizar-formato">Cotiza un formato de malla antimaleza</a>
+        </p>}
         <p className="legal-p"><a href={whatsappLink(`Hola, leí la guía sobre ${tagName(post).toLowerCase()} y quiero cotizar. Mi comuna es: `)} target="_blank" rel="noopener noreferrer">WhatsApp +56 9 8731 6764</a> · <a href={`mailto:${business.email}`}>{business.email}</a></p>
       </div>
       <div className="panel legal-contact">

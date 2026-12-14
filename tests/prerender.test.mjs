@@ -40,3 +40,19 @@ test('sitemap enumera las rutas reales y robots permite renderizar recursos',asy
  const notFound=await readFile('dist/404.html','utf8');assert.ok(notFound.includes('noindex, follow'));
  const nginx=await readFile('nginx.conf','utf8');assert.ok(nginx.includes('try_files $uri $uri/index.html =404'));
 });
+
+test('el piloto de cotización está limitado a antimaleza y enlazado desde sus guías', async () => {
+  const category = await readFile('dist/malla-antimaleza/index.html', 'utf8');
+  assert.ok(category.includes('id="cotizar-formato"'));
+  const rows = [...category.matchAll(/class="format-quote-row"/g)].length;
+  assert.ok(rows > 0);
+  assert.equal(rows, (category.match(/<option>Malla antimaleza,/g) || []).length);
+  for (const { path } of CATEGORIES.filter(category => category.path !== '/malla-antimaleza')) {
+    const html = await readFile(`dist${path}/index.html`, 'utf8');
+    assert.ok(!html.includes('id="cotizar-formato"'), path);
+  }
+  for (const { path } of BLOG_POSTS.filter(post => post.category === '/malla-antimaleza')) {
+    const html = await readFile(`dist${path}/index.html`, 'utf8');
+    assert.ok(html.includes('href="/malla-antimaleza#cotizar-formato"'), path);
+  }
+});
