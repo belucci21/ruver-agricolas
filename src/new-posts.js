@@ -1,5 +1,31 @@
 export const NEW_POSTS = [
   {
+    path: '/blog/precio-malla-raschel-por-rollo-y-m2', slug: 'precio-malla-raschel-por-rollo-y-m2',
+    title: 'Precio de malla raschel por rollo y m² | Blog RUVER',
+    headline: 'Cómo comparar el precio de malla raschel por rollo y por m²',
+    description: 'Compara el costo de rollos de malla raschel 65 % y 80 % por superficie nominal, IVA y flete. Ejemplo de 2,10 y 4,20 × 100 m.',
+    date: '2026-12-18', dateLabel: '18 de diciembre de 2026', category: '/malla-raschel',
+    sections: [
+      { heading: 'Qué incluye el precio por rollo', paragraphs: ['Para comparar ofertas de raschel en Chile, anota el ancho, el largo, el porcentaje de sombra, el color y la presentación. Dos precios por rollo pueden corresponder a superficies diferentes. En RUVER los precios del catálogo se muestran tanto netos como con IVA y el flete se confirma según la comuna.'], links: [{ before: 'Consulta los ', text: 'precios y medidas de los rollos de malla raschel', href: '/malla-raschel', after: ' para obtener los importes vigentes del catálogo.' }] },
+      { heading: 'Calcular el costo por metro cuadrado nominal', paragraphs: ['Un rollo de 2,10 × 100 m contiene 210 m² nominales. Uno de 4,20 × 100 m contiene 420 m². Divide el precio con IVA de cada rollo por 210 o 420, respectivamente, para comparar su costo por m². Por ejemplo, si dos ofertas hipotéticas cuestan $84.000 y $168.000 con IVA, ambas equivalen a $400 por m² nominal.', 'El cálculo sirve para comparar compras por rollo. Confirma la presentación de venta y considera los recortes, solapes y fijaciones que requieren la superficie real y el soporte.'] },
+      { heading: 'Comparar formatos con la misma sombra', paragraphs: ['Si un proyecto requiere raschel 80 %, compara primero los rollos de 80 % con el ancho y color apropiados. Una opción de 65 % puede cumplir una función distinta. Compara la superficie de material, el número de uniones que necesitas y el costo puesto en tu comuna.'], links: [{ before: 'Revisa también la ', text: 'guía sobre porcentajes de sombra', href: '/blog/raschel-porcentaje-de-sombra', after: ' y el ejemplo de cálculo de paños antes de decidir tu compra.' }] },
+      { heading: 'Preparar la cotización completa', paragraphs: ['Envía porcentaje de sombra, color, ancho y largo, número de rollos y comuna. Pide confirmar disponibilidad, IVA y despacho. Si buscas cubrir una reja existente, indica sus dimensiones y el tipo de soporte; el precio del rollo corresponde a la malla.'], links: [{ before: 'Para medir tu estructura, utiliza el ', text: 'ejemplo de cálculo de malla para sombreadero', href: '/blog/medir-malla-sombreadero', after: '.' }] },
+    ],
+  },
+  {
+    path: '/blog/bandejas-almacigueras-precio-caja-100', slug: 'bandejas-almacigueras-precio-caja-100',
+    title: 'Bandejas almacigueras: precio por caja de 100 | Blog RUVER',
+    headline: 'Comprar bandejas almacigueras por caja de 100: cómo comparar el precio',
+    description: 'Calcula el costo por bandeja y por celda al cotizar una caja de 100 almacigueras de 128 o 200 celdas para semilleros y viveros.',
+    date: '2026-12-18', dateLabel: '18 de diciembre de 2026', category: '/bandejas-almacigueras',
+    sections: [
+      { heading: 'Comprar por unidad o por caja', paragraphs: ['RUVER ofrece bandejas almacigueras de 50, 72, 128, 200 y 288 celdas por unidad y por caja de 100 bandejas. Para un vivero o una siembra planificada, comprueba cuántas bandejas necesitas de cada formato y compara el coste unitario de ambas presentaciones.'], links: [{ before: 'Consulta los ', text: 'precios por bandeja y caja de 100', href: '/bandejas-almacigueras', after: ' del catálogo RUVER.' }] },
+      { heading: 'Comparar el costo unitario con IVA', paragraphs: ['Divide el precio con IVA de una caja entre 100. Por ejemplo, si una caja hipotética cuesta $100.000, el costo de cada bandeja es $1.000 antes del flete. Si el despacho de esa caja costara $10.000, el costo de adquisición por bandeja sería $1.100.', 'Para calcular la inversión total de varias cajas, suma los costos de cada presentación y confirma el despacho hasta tu comuna. Los importes del ejemplo son ilustrativos; consulta la tabla comercial para el precio vigente.'] },
+      { heading: 'Capacidad de una caja de 128 o 200 celdas', paragraphs: ['Una caja de 100 bandejas con 128 cavidades contiene 12.800 celdas. La presentación de 200 celdas suma 20.000 cavidades. Estas cifras representan plazas de siembra teóricas; el número de plantines aptos para trasplante depende de la germinación y del manejo.', 'Para comparar costo por celda, divide el precio por bandeja entre las cavidades. Revisa también volumen del alvéolo y dimensiones físicas, porque la capacidad y el costo por celda son solo parte de la elección.'], links: [{ before: 'Consulta la ', text: 'guía para elegir bandejas según el cultivo', href: '/blog/bandejas-almacigueras-celdas', after: ' y confirma la ficha técnica.' }] },
+      { heading: 'Qué indicar al solicitar el presupuesto', paragraphs: ['Especifica número de celdas, cantidad de cajas y bandejas sueltas, comuna y fecha aproximada en la que necesitas el material. RUVER revisará disponibilidad, importe con IVA y despacho antes de confirmar la compra.'] },
+    ],
+  },
+  {
     path: '/blog/como-elegir-manta-antihelada', slug: 'como-elegir-manta-antihelada',
     title: 'Cómo elegir manta antihelada de 17 g | Blog RUVER',
     headline: 'Manta antihelada de 17 g: qué revisar antes de elegir',
