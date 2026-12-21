@@ -1,6 +1,7 @@
 import { PAGES } from './routes.js';
 import { BLOG_INDEX } from './blog.js';
 import { clearConsent, CONSENT_EVENT } from './consent.js';
+import { business } from './config.js';
 
 export function Hero({onQuote = () => {}}) { return (<section id="inicio" className="s8 section-inicio">
 <div className="s9">
@@ -274,6 +275,7 @@ export function Footer({ path = '' }) { return (<footer className="s104">
 <span>Insumos Agrícolas RUVER</span>
 <span className="footer-detail">Mallas agrícolas, bandejas almacigueras y cintas de riego</span>
 <span className="footer-detail">Insuagri Ruver SpA · RUT 77.872.414-6 · Av. San Isidro 21H, Quillota, Chile</span>
+<a className="footer-detail" href={`https://wa.me/${business.whatsapp}`} target="_blank" rel="noopener noreferrer">WhatsApp +56 9 8731 6764</a>
 </div>
 <nav className="footer-legal" aria-label="Documentos legales">
 <a href={BLOG_INDEX.path}>Blog de guías</a>

@@ -41,18 +41,16 @@ test('sitemap enumera las rutas reales y robots permite renderizar recursos',asy
  const nginx=await readFile('nginx.conf','utf8');assert.ok(nginx.includes('try_files $uri $uri/index.html =404'));
 });
 
-test('el piloto de cotización está limitado a antimaleza y enlazado desde sus guías', async () => {
-  const category = await readFile('dist/malla-antimaleza/index.html', 'utf8');
-  assert.ok(category.includes('id="cotizar-formato"'));
-  const rows = [...category.matchAll(/class="format-quote-row"/g)].length;
-  assert.ok(rows > 0);
-  assert.equal(rows, (category.match(/<option>Malla antimaleza,/g) || []).length);
-  for (const { path } of CATEGORIES.filter(category => category.path !== '/malla-antimaleza')) {
+test('antimaleza y almacigueras tienen cotización por formato enlazada desde sus guías', async () => {
+  const expected = new Map([['/malla-antimaleza', 19], ['/bandejas-almacigueras', 10]]);
+  for (const { path } of CATEGORIES) {
     const html = await readFile(`dist${path}/index.html`, 'utf8');
-    assert.ok(!html.includes('id="cotizar-formato"'), path);
+    assert.equal(html.includes('id="cotizar-formato"'), expected.has(path), path);
+    const rows = [...html.matchAll(/class="format-quote-row"/g)].length;
+    assert.equal(rows, expected.get(path) || 0, path);
   }
-  for (const { path } of BLOG_POSTS.filter(post => post.category === '/malla-antimaleza')) {
-    const html = await readFile(`dist${path}/index.html`, 'utf8');
-    assert.ok(html.includes('href="/malla-antimaleza#cotizar-formato"'), path);
+  for (const post of BLOG_POSTS.filter(post => expected.has(post.category) && !post.topic)) {
+    const html = await readFile(`dist${post.path}/index.html`, 'utf8');
+    assert.ok(html.includes(`href="${post.category}#cotizar-formato"`), post.path);
   }
 });

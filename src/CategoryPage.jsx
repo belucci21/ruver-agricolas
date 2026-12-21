@@ -18,7 +18,7 @@ export function CategoryPage({ category: c }) {
   const guide = BLOG_POSTS.find(post => post.category === c.path && !post.topic);
   const products = catalog.filter(product => product[0].startsWith(c.prefix));
   const useCase = CATEGORY_USES[c.path];
-  const hasFormatQuote = c.path === '/malla-antimaleza' && products.length > 0;
+  const hasFormatQuote = c.formatQuote && products.length > 0;
   const [selectedFormat, setSelectedFormat] = useState('');
   const quantityInput = useRef(null);
 
@@ -38,7 +38,7 @@ export function CategoryPage({ category: c }) {
     <div className="container legal-body">
       <h2>Formatos y precios</h2>
       <p>Pesos chilenos. El precio con IVA incluye el 19 %; el flete se confirma aparte. Consulta stock y condiciones antes de pagar.</p>
-      {hasFormatQuote && <FormatQuote products={products} format={selectedFormat}
+      {hasFormatQuote && <FormatQuote category={c} products={products} format={selectedFormat}
         setFormat={setSelectedFormat} quantityInput={quantityInput} />}
       <div className="catalog-scroll">
         <table className="seo-table">
